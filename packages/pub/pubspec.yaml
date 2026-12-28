@@ -1,0 +1,15 @@
+name: g1_rules_drill
+description: Ontario G1 rules of the road drill with 60 original questions across 11 topics, topic drills, scoring against the 80% mark and per-topic mastery.
+version: 1.0.0
+homepage: https://practiceg1test.com/g1-rules-test/
+repository: https://github.com/nbkdevs/g1-rules-drill
+
+environment:
+  sdk: ^3.0.0
+
+dev_dependencies:
+  test: ^1.25.0
+  lints: ^4.0.0
+
+executables:
+  g1-rules-drill:

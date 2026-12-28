@@ -1,0 +1,22 @@
+{
+  "name": "g1-rules-drill",
+  "displayName": "G1 Rules of the Road Drill",
+  "description": "Drill Ontario G1 rules of the road by topic: right of way, parking, speed, school buses, intersections and more, with explanations and mastery per topic.",
+  "version": "1.0.0",
+  "publisher": "nbkdevs",
+  "license": "MIT",
+  "icon": "icon.png",
+  "engines": { "vscode": "^1.85.0" },
+  "categories": ["Other"],
+  "keywords": ["g1", "driving test", "rules of the road", "ontario", "quiz"],
+  "main": "./extension.js",
+  "activationEvents": [],
+  "contributes": {
+    "commands": [
+      { "command": "g1RulesDrill.open", "title": "G1 Rules Drill: Open" },
+      { "command": "g1RulesDrill.topics", "title": "G1 Rules Drill: Choose a topic" }
+    ]
+  },
+  "repository": { "type": "git", "url": "https://github.com/nbkdevs/g1-rules-drill" },
+  "homepage": "https://practiceg1test.com/g1-rules-test/"
+}

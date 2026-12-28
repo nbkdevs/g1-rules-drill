@@ -1,0 +1,21 @@
+[package]
+name = "g1-rules-drill"
+version = "1.0.0"
+edition = "2021"
+description = "Ontario G1 rules of the road drill: 60 original questions across 11 topics, topic drills, shuffled choices, scoring against the 80% mark and per-topic mastery. Library + CLI, no dependencies."
+license = "MIT"
+authors = ["G1 Practice Test"]
+homepage = "https://practiceg1test.com/g1-rules-test/"
+documentation = "https://docs.rs/g1-rules-drill"
+repository = "https://github.com/nbkdevs/g1-rules-drill"
+readme = "README.md"
+keywords = ["g1", "ontario", "driving-test", "rules-of-the-road", "quiz"]
+categories = ["command-line-utilities", "games"]
+include = ["src/**", "Cargo.toml", "README.md", "LICENSE"]
+
+[lib]
+name = "g1_rules_drill"
+
+[[bin]]
+name = "g1-rules-drill"
+path = "src/bin/cli.rs"
